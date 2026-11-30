@@ -1,0 +1,1910 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter%3Awght%40100..900&family=JetBrains+Mono%3Awght%40100..800&family=Plus+Jakarta+Sans%3Awght%40200..800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body style="background-color: #ffffffff">
+    <div
+      data-pencil-name="Tambah Pengurus (Form Subclass Dinamis)"
+      class="box-border w-[1280px] h-fit flex flex-col gap-0 p-[0px_0px_0px_256px] justify-start items-start bg-[#ffffffff] [background-image:linear-gradient(#f8fafcff,_#f8fafcff)] bg-no-repeat bg-[length:100%_100%] relative"
+    >
+      <div
+        data-pencil-name="Header"
+        class="box-border w-[1024px] h-[64px] [box-shadow:0px_1px_7px_#00000008] [backdrop-filter:blur(10.5px)] absolute left-[256px] top-0 flex flex-row gap-[148.92px] p-[0px_24px] justify-between items-center bg-[#ffffffe6] [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#e2e8f0ff] [z-index:0]"
+      >
+        <div
+          data-pencil-name="Container"
+          class="box-border w-[384px] shrink-0 h-fit flex flex-row gap-0 justify-start items-center"
+        >
+          <div
+            data-pencil-name="Container"
+            class="box-border [flex:1_1_0] h-fit flex flex-row gap-0 justify-start items-center relative"
+          >
+            <div
+              data-pencil-name="Input"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[7px_16px_7px_36px] justify-start items-start bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                >
+                  Cari pengurus, divisi, atau ID...
+                </div>
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 13.5 13.5"
+              preserveAspectRatio="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[13.5px] h-[13.5px] absolute left-[14.25px] top-[10.25px] overflow-visible [z-index:1]"
+            >
+              <path
+                d="M12.45 13.5L7.7249999 8.7749996C7.3499999 9.0749998 6.9187503 9.3125 6.4312501 9.4875002C5.9437499 9.6625004 5.4250002 9.75 4.875 9.75C3.5125 9.75 2.359375 9.2781258 1.415625 8.3343754C0.47187495 7.3906255 0 6.2375002 0 4.875C0 3.5125 0.47187495 2.359375 1.415625 1.415625C2.359375 0.47187495 3.5125 0 4.875 0C6.2375002 0 7.3906255 0.47187495 8.3343754 1.415625C9.2781258 2.359375 9.75 3.5125 9.75 4.875C9.75 5.4250002 9.6625004 5.9437499 9.4875002 6.4312501C9.3125 6.9187503 9.0749998 7.3499999 8.7749996 7.7249999L13.5 12.45L12.45 13.5L12.45 13.5M4.875 8.25C5.8125 8.25 6.609375 7.921875 7.265625 7.265625C7.921875 6.609375 8.25 5.8125 8.25 4.875C8.25 3.9375 7.921875 3.140625 7.265625 2.484375C6.609375 1.828125 5.8125 1.5 4.875 1.5C3.9375 1.5 3.140625 1.828125 2.484375 2.484375C1.828125 3.140625 1.5 3.9375 1.5 4.875C1.5 5.8125 1.828125 6.609375 2.484375 7.265625C3.140625 7.921875 3.9375 8.25 4.875 8.25L4.875 8.25"
+                fill="#64748bff"
+                fill-rule="nonzero"
+              ></path>
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Container"
+          class="box-border w-fit shrink-0 h-fit flex flex-row gap-[16px] justify-start items-center"
+        >
+          <div
+            data-pencil-name="Button"
+            class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 p-[8px_8px_12px_8px] justify-center items-center rounded-[8px] relative"
+          >
+            <svg
+              data-pencil-name="Icon"
+              viewBox="0 0 14.666666984558105 18.33333396911621"
+              preserveAspectRatio="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="box-border w-[14.667px] h-[18.333px] shrink-0 overflow-visible relative [z-index:0]"
+            >
+              <path
+                d="M0 15.583333L0 13.75L1.8333334 13.75L1.8333334 7.3333335C1.8333334 6.0652781 2.2152779 4.9385414 2.9791667 3.953125C3.7430556 2.9677083 4.7361112 2.3222222 5.9583335 2.0166667L5.9583335 1.375C5.9583335 0.99305558 6.0920138 0.66840279 6.359375 0.40104166C6.6267362 0.13368055 6.9513888 0 7.3333335 0C7.7152781 0 8.0399313 0.13368055 8.307292 0.40104166C8.5746527 0.66840279 8.708333 0.99305558 8.708333 1.375L8.708333 2.0166667C9.9305553 2.3222222 10.923611 2.9677083 11.6875 3.953125C12.451389 4.9385414 12.833333 6.0652781 12.833333 7.3333335L12.833333 13.75L14.666667 13.75L14.666667 15.583333L0 15.583333L0 15.583333M7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333L7.3333335 8.708333M7.3333335 18.333334C6.8291669 18.333334 6.3975697 18.15382 6.0385418 17.794792C5.6795139 17.435764 5.5 17.004168 5.5 16.5L9.166667 16.5C9.166667 17.004168 8.9871531 17.435764 8.6281252 17.794792C8.2690973 18.15382 7.8375001 18.333334 7.3333335 18.333334L7.3333335 18.333334M3.6666667 13.75L11 13.75L11 7.3333335C11 6.3250003 10.640972 5.4618058 9.9229164 4.7437501C9.2048607 4.0256944 8.3416672 3.6666667 7.3333335 3.6666667C6.3250003 3.6666667 5.4618058 4.0256944 4.7437501 4.7437501C4.0256944 5.4618058 3.6666667 6.3250003 3.6666667 7.3333335L3.6666667 13.75L3.6666667 13.75"
+                fill="#64748bff"
+                fill-rule="nonzero"
+              ></path>
+            </svg>
+            <div
+              data-pencil-name="Background"
+              class="box-border w-[8px] h-[8px] absolute left-[24px] top-[6px] bg-[#dc2626ff] rounded-[9999px] [z-index:1]"
+            ></div>
+          </div>
+          <div
+            data-pencil-name="Vertical Divider"
+            class="box-border w-[1px] shrink-0 h-[24px] bg-[#e2e8f0ff]"
+          ></div>
+          <div
+            data-pencil-name="Container"
+            class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] p-[0px_0px_0px_4px] justify-start items-center"
+          >
+            <div
+              data-pencil-name="Profile"
+              class="box-border w-[32px] shrink-0 h-[32px] [box-shadow:0px_0px_0px_#e2e8f0] bg-[url('')] bg-no-repeat bg-[length:100%_100%] rounded-[9999px] overflow-hidden"
+            ></div>
+            <div
+              data-pencil-name="Container"
+              class="box-border w-[122.59px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[12px]/[15px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                >
+                  Richardo N. Liemanto
+                </div>
+              </div>
+              <div
+                data-pencil-name="Margin:align-flex-start"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Margin"
+                  class="box-border w-fit h-fit shrink-0 flex flex-col gap-0 p-[2px_0px_0px_0px] justify-start items-start"
+                >
+                  <div
+                    data-pencil-name="Background"
+                    class="box-border w-fit h-fit shrink-0 flex flex-col gap-0 p-[2px_6px] justify-start items-start bg-[#dbeafeff] rounded-[4px]"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[11px]/[14px] box-border text-[#1e40afff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                    >
+                      Admin Pusat
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-name="Aside"
+        class="box-border w-[256px] h-[800px] absolute left-0 top-0 flex flex-col gap-[372px] justify-between items-start bg-[#ffffffff] [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#e2e8f0ff] [z-index:1]"
+      >
+        <div
+          data-pencil-name="Container"
+          class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+        >
+          <div
+            data-pencil-name="HorizontalBorder"
+            class="box-border w-full h-[64px] shrink-0 flex flex-row gap-[8px] p-[0px_16px] justify-start items-center [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#e2e8f0ff]"
+          >
+            <div
+              data-pencil-name="Container"
+              class="box-border w-[204px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[16px]/[24px] box-border w-[185px] text-[#00652cff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold tracking-[-0.4px] text-left"
+                >
+                  Green Generation
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[11px]/[11px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                >
+                  Sistem Manajemen SDM
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Container"
+            class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[13px_16px_9px_16px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Text"
+              class="text-[11px]/[14px] box-border w-full text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.55px] text-left"
+            >
+              MENU UTAMA
+            </div>
+          </div>
+          <div
+            data-pencil-name="Nav"
+            class="box-border w-full h-fit shrink-0 flex flex-col gap-[4px] p-[0px_8px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Link"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[8px] p-[10px_16px] justify-start items-center rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <svg
+                  data-pencil-name="Icon"
+                  viewBox="0 0 15 15"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[15px] h-[15px] shrink-0 overflow-visible"
+                >
+                  <path
+                    d="M0 6.6666665L0 0L6.6666665 0L6.6666665 6.6666665L0 6.6666665L0 6.6666665M0 15L0 8.333333L6.6666665 8.333333L6.6666665 15L0 15L0 15M8.333333 6.6666665L8.333333 0L15 0L15 6.6666665L8.333333 6.6666665L8.333333 6.6666665M8.333333 15L8.333333 8.333333L15 8.333333L15 15L8.333333 15L8.333333 15M1.6666666 5L5 5L5 1.6666666L1.6666666 1.6666666L1.6666666 5L1.6666666 5M10 5L13.333333 5L13.333333 1.6666666L10 1.6666666L10 5L10 5M10 13.333333L13.333333 13.333333L13.333333 10L10 10L10 13.333333L10 13.333333M1.6666666 13.333333L5 13.333333L5 10L1.6666666 10L1.6666666 13.333333L1.6666666 13.333333M10 5L10 5L10 5L10 5L10 5L10 5M10 10L10 10L10 10L10 10L10 10L10 10M5 10L5 10L5 10L5 10L5 10L5 10M5 5L5 5L5 5L5 5L5 5L5 5"
+                    fill="#3f493fff"
+                    fill-rule="nonzero"
+                  ></path>
+                </svg>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[14px]/[20px] box-border text-[#3f493fff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  Dashboard
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Link"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[8px] p-[10px_16px] justify-start items-center rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <svg
+                  data-pencil-name="Icon"
+                  viewBox="0 0 18.33333396911621 13.333333015441895"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[18.333px] h-[13.333px] shrink-0 overflow-visible"
+                >
+                  <path
+                    d="M0 13.333333L0 11C0 10.527778 0.12152779 10.09375 0.36458334 9.697917C0.6076389 9.302084 0.93055558 9 1.3333334 8.791667C2.1944444 8.3611116 3.0694444 8.0381947 3.9583333 7.8229165C4.8472223 7.6076388 5.75 7.5 6.6666665 7.5C7.583333 7.5 8.4861107 7.6076388 9.375 7.8229165C10.263889 8.0381947 11.138889 8.3611116 12 8.791667C12.402778 9 12.725695 9.302084 12.96875 9.697917C13.211805 10.09375 13.333333 10.527778 13.333333 11L13.333333 13.333333L0 13.333333L0 13.333333M15 13.333333L15 10.833333C15 10.222222 14.829861 9.635417 14.489583 9.072917C14.149305 8.510417 13.666667 8.0277777 13.041667 7.625C13.75 7.7083335 14.416667 7.8506942 15.041667 8.052083C15.666667 8.2534723 16.25 8.5 16.791666 8.791667C17.291666 9.0694447 17.673611 9.3784723 17.9375 9.71875C18.201389 10.059028 18.333334 10.430555 18.333334 10.833333L18.333334 13.333333L15 13.333333L15 13.333333M6.6666665 6.6666665C5.75 6.6666665 4.9652777 6.3402777 4.3125 5.6875C3.6597223 5.0347223 3.3333333 4.25 3.3333333 3.3333333C3.3333333 2.4166665 3.6597223 1.6319444 4.3125 0.97916669C4.9652777 0.3263889 5.75 0 6.6666665 0C7.583333 0 8.3680553 0.3263889 9.020833 0.97916669C9.6736107 1.6319444 10 2.4166665 10 3.3333333C10 4.25 9.6736107 5.0347223 9.020833 5.6875C8.3680553 6.3402777 7.583333 6.6666665 6.6666665 6.6666665L6.6666665 6.6666665M15 3.3333333C15 4.25 14.673611 5.0347223 14.020833 5.6875C13.368055 6.3402777 12.583334 6.6666665 11.666667 6.6666665C11.513889 6.6666665 11.319444 6.6493058 11.083333 6.6145835C10.847222 6.5798612 10.652778 6.5416665 10.5 6.5C10.875 6.0555553 11.163194 5.5625 11.364583 5.0208335C11.565972 4.479167 11.666667 3.9166665 11.666667 3.3333333C11.666667 2.75 11.565972 2.1875 11.364583 1.6458334C11.163194 1.1041667 10.875 0.6111111 10.5 0.16666667C10.694445 0.097222224 10.888888 0.052083336 11.083333 0.03125C11.277778 0.010416666 11.472222 0 11.666667 0C12.583334 0 13.368055 0.3263889 14.020833 0.97916669C14.673611 1.6319444 15 2.4166665 15 3.3333333L15 3.3333333M1.6666666 11.666667L11.666667 11.666667L11.666667 11C11.666667 10.847222 11.628472 10.708333 11.552083 10.583333C11.475694 10.458333 11.375 10.361112 11.25 10.291667C10.5 9.916667 9.7430563 9.635417 8.979167 9.447917C8.2152777 9.260417 7.4444442 9.166667 6.6666665 9.166667C5.8888888 9.166667 5.1180553 9.260417 4.3541665 9.447917C3.5902777 9.635417 2.8333333 9.916667 2.0833333 10.291667C1.9583333 10.361112 1.8576388 10.458333 1.78125 10.583333C1.7048612 10.708333 1.6666666 10.847222 1.6666666 11L1.6666666 11.666667L1.6666666 11.666667M6.6666665 5C7.125 5 7.5173612 4.8368053 7.84375 4.5104165C8.1701393 4.1840277 8.333333 3.7916665 8.333333 3.3333333C8.333333 2.875 8.1701393 2.4826388 7.84375 2.15625C7.5173612 1.8298612 7.125 1.6666666 6.6666665 1.6666666C6.208333 1.6666666 5.8159723 1.8298612 5.4895835 2.15625C5.1631947 2.4826388 5 2.875 5 3.3333333C5 3.7916665 5.1631947 4.1840277 5.4895835 4.5104165C5.8159723 4.8368053 6.208333 5 6.6666665 5L6.6666665 5M6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667M6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333"
+                    fill="#3f493fff"
+                    fill-rule="nonzero"
+                  ></path>
+                </svg>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[14px]/[20px] box-border text-[#3f493fff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  Data Pengurus
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Link"
+              class="box-border w-full h-fit shrink-0 [box-shadow:0px_1px_1.75px_#0000000d] flex flex-row gap-[8px] p-[10px_16px] justify-start items-center bg-[#15803dff] rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <svg
+                  data-pencil-name="Icon"
+                  viewBox="0 0 18.33333396911621 13.333333015441895"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[18.333px] h-[13.333px] shrink-0 overflow-visible"
+                >
+                  <path
+                    d="M14.166667 8.333333L14.166667 5.8333335L11.666667 5.8333335L11.666667 4.1666665L14.166667 4.1666665L14.166667 1.6666666L15.833333 1.6666666L15.833333 4.1666665L18.333334 4.1666665L18.333334 5.8333335L15.833333 5.8333335L15.833333 8.333333L14.166667 8.333333L14.166667 8.333333M6.6666665 6.6666665C5.75 6.6666665 4.9652777 6.3402777 4.3125 5.6875C3.6597223 5.0347223 3.3333333 4.25 3.3333333 3.3333333C3.3333333 2.4166665 3.6597223 1.6319444 4.3125 0.97916669C4.9652777 0.3263889 5.75 0 6.6666665 0C7.583333 0 8.3680553 0.3263889 9.020833 0.97916669C9.6736107 1.6319444 10 2.4166665 10 3.3333333C10 4.25 9.6736107 5.0347223 9.020833 5.6875C8.3680553 6.3402777 7.583333 6.6666665 6.6666665 6.6666665L6.6666665 6.6666665M0 13.333333L0 11C0 10.527778 0.12152779 10.09375 0.36458334 9.697917C0.6076389 9.302084 0.93055558 9 1.3333334 8.791667C2.1944444 8.3611116 3.0694444 8.0381947 3.9583333 7.8229165C4.8472223 7.6076388 5.75 7.5 6.6666665 7.5C7.583333 7.5 8.4861107 7.6076388 9.375 7.8229165C10.263889 8.0381947 11.138889 8.3611116 12 8.791667C12.402778 9 12.725695 9.302084 12.96875 9.697917C13.211805 10.09375 13.333333 10.527778 13.333333 11L13.333333 13.333333L0 13.333333L0 13.333333M1.6666666 11.666667L11.666667 11.666667L11.666667 11C11.666667 10.847222 11.628472 10.708333 11.552083 10.583333C11.475694 10.458333 11.375 10.361112 11.25 10.291667C10.5 9.916667 9.7430563 9.635417 8.979167 9.447917C8.2152777 9.260417 7.4444442 9.166667 6.6666665 9.166667C5.8888888 9.166667 5.1180553 9.260417 4.3541665 9.447917C3.5902777 9.635417 2.8333333 9.916667 2.0833333 10.291667C1.9583333 10.361112 1.8576388 10.458333 1.78125 10.583333C1.7048612 10.708333 1.6666666 10.847222 1.6666666 11L1.6666666 11.666667L1.6666666 11.666667M6.6666665 5C7.125 5 7.5173612 4.8368053 7.84375 4.5104165C8.1701393 4.1840277 8.333333 3.7916665 8.333333 3.3333333C8.333333 2.875 8.1701393 2.4826388 7.84375 2.15625C7.5173612 1.8298612 7.125 1.6666666 6.6666665 1.6666666C6.208333 1.6666666 5.8159723 1.8298612 5.4895835 2.15625C5.1631947 2.4826388 5 2.875 5 3.3333333C5 3.7916665 5.1631947 4.1840277 5.4895835 4.5104165C5.8159723 4.8368053 6.208333 5 6.6666665 5L6.6666665 5M6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333L6.6666665 3.3333333M6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667L6.6666665 11.666667"
+                    fill="#ffffffff"
+                    fill-rule="nonzero"
+                  ></path>
+                </svg>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[14px]/[20px] box-border text-[#ffffffff] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  Tambah Pengurus
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Link"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[8px] p-[10px_16px] justify-start items-center rounded-[8px]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <svg
+                  data-pencil-name="Icon"
+                  viewBox="0 0 16.66666603088379 15"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[16.667px] h-[15px] shrink-0 overflow-visible"
+                >
+                  <path
+                    d="M10.833333 15L10.833333 12.5L7.5 12.5L7.5 4.1666665L5.8333335 4.1666665L5.8333335 6.6666665L0 6.6666665L0 0L5.8333335 0L5.8333335 2.5L10.833333 2.5L10.833333 0L16.666666 0L16.666666 6.6666665L10.833333 6.6666665L10.833333 4.1666665L9.166667 4.1666665L9.166667 10.833333L10.833333 10.833333L10.833333 8.333333L16.666666 8.333333L16.666666 15L10.833333 15L10.833333 15M1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 5L1.6666666 5L1.6666666 1.6666666L1.6666666 1.6666666M12.5 10L12.5 10L12.5 13.333333L12.5 13.333333L12.5 10L12.5 10M12.5 1.6666666L12.5 1.6666666L12.5 5L12.5 5L12.5 1.6666666L12.5 1.6666666M12.5 5L15 5L15 1.6666666L12.5 1.6666666L12.5 5L12.5 5M12.5 13.333333L15 13.333333L15 10L12.5 10L12.5 13.333333L12.5 13.333333M1.6666666 5L4.1666665 5L4.1666665 1.6666666L1.6666666 1.6666666L1.6666666 5L1.6666666 5"
+                    fill="#3f493fff"
+                    fill-rule="nonzero"
+                  ></path>
+                </svg>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[14px]/[20px] box-border text-[#3f493fff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  Data Divisi
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-name="Main"
+        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[64px_0px_0px_0px] justify-start items-start bg-[#f8fafcff] relative [z-index:2]"
+      >
+        <div
+          data-pencil-name="Container"
+          class="box-border w-full h-fit shrink-0 flex flex-col gap-[24px] p-[24px] justify-start items-start"
+        >
+          <div
+            data-pencil-name="Top Breadcrumb &amp; Metadata Navigation"
+            class="box-border w-full h-fit shrink-0 flex flex-row gap-[388.44px] justify-between items-center"
+          >
+            <div
+              data-pencil-name="Nav - Breadcrumb"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="Link"
+                class="box-border w-fit shrink-0 h-fit flex flex-row gap-[4px] justify-start items-center"
+              >
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 10.666666984558105 12"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[10.667px] h-[12px] shrink-0 overflow-visible"
+                  >
+                    <path
+                      d="M1.3333334 10.666667L3.3333333 10.666667L3.3333333 6.6666665L7.3333335 6.6666665L7.3333335 10.666667L9.333333 10.666667L9.333333 4.6666665L5.3333335 1.6666666L1.3333334 4.6666665L1.3333334 10.666667L1.3333334 10.666667M0 12L0 4L5.3333335 0L10.666667 4L10.666667 12L6 12L6 8L4.6666665 8L4.6666665 12L0 12L0 12M5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665L5.3333335 6.1666665"
+                      fill="#64748bff"
+                      fill-rule="nonzero"
+                    ></path>
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                >
+                  <div
+                    data-pencil-name="Text"
+                    class="text-[12px]/[16px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                  >
+                    Home
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[11px]/[14px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                >
+                  /
+                </div>
+              </div>
+              <div
+                data-pencil-name="Link"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[12px]/[16px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                >
+                  Data Pengurus
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[11px]/[14px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                >
+                  /
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Text"
+                  class="text-[12px]/[16px] box-border text-[#00652cff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                >
+                  Tambah Pengurus Baru
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Header Panel with Eco-Editorial Accent"
+            class="box-border w-full h-fit shrink-0 [box-shadow:0px_1px_1.75px_#0000000d] flex flex-col gap-0 p-[32px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[12px] overflow-hidden relative"
+          >
+            <div
+              data-pencil-name="Overlay+Blur"
+              class="box-border w-[256px] h-[256px] [filter:blur(35px)] absolute left-[767px] top-[-47px] bg-[#00652c01] rounded-[9999px] [z-index:0]"
+            ></div>
+            <div
+              data-pencil-name="Container"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[58.52px] justify-between items-center relative [z-index:1]"
+            >
+              <div
+                data-pencil-name="Container"
+                class="box-border w-[672px] shrink-0 h-fit flex flex-col gap-[4px] justify-start items-start"
+              >
+                <div
+                  data-pencil-name="Heading 1"
+                  class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                >
+                  <div
+                    data-pencil-name="Text"
+                    class="text-[24px]/[32px] box-border text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-bold tracking-[-0.6px] text-left [white-space:nowrap]"
+                  >
+                    Form Registrasi &amp; Penugasan Pengurus GGI
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Main Registration Multi-part Form Container"
+            class="box-border w-full h-fit shrink-0 flex flex-col gap-[24px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Bagian 1: Data Umum Superclass `Pengurus"
+              class="box-border w-full h-fit shrink-0 [box-shadow:0px_1px_1.75px_#0000000d] flex flex-col gap-0 justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[12px] overflow-hidden"
+            >
+              <div
+                data-pencil-name="Overlay+HorizontalBorder"
+                class="box-border w-full h-fit shrink-0 flex flex-row gap-[247.18px] p-[16px_24px] justify-between items-center bg-[#f8fafc5c] [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#e2e8f0ff]"
+              >
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Background"
+                    class="box-border w-[28px] shrink-0 h-[28px] flex flex-row gap-0 justify-center items-center bg-[#15803dff] rounded-[9999px]"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[11px]/[14px] box-border text-[#ffffffff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-center [white-space:nowrap]"
+                    >
+                      1
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-[478.66px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Heading 2"
+                      class="box-border w-full h-[25px] shrink-0 relative"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[16px]/[24px] box-border absolute left-0 top-[-0.5px] text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold text-left [white-space:nowrap] [z-index:0]"
+                      >
+                        Data Umum Pengurus
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Background+Border"
+                  class="box-border w-[161px] shrink-0 h-[22px] flex flex-col gap-0 p-[4px_10px] justify-start items-start bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[4px]"
+                ></div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-[388px] shrink-0 relative"
+              >
+                <div
+                  data-pencil-name="ID Pengurus (Readonly Auto-generated)"
+                  class="box-border w-[451px] h-fit absolute left-[24px] top-[24px] flex flex-col gap-[6px] p-[0px_0px_4px_0px] justify-start items-start [z-index:0]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[188.43px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        ID Pengurus (Auto-Generated)
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[11px]/[14px] box-border text-[#00652cff] font-[Inter,system-ui,sans-serif] font-normal tracking-[0.22px] text-left [white-space:nowrap]"
+                      >
+                        Sistem Otomatis
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[8px_16px_8px_36px] justify-start items-start bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border w-full text-[#0f172aff] font-['JetBrains_Mono',system-ui,sans-serif] font-bold text-left"
+                        >
+                          P-2026-089
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 15"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[15px] absolute left-[13.5px] top-[9.5px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M1.5 15C1.0875 15 0.734375 14.853125 0.44062501 14.559375C0.14687502 14.265625 0 13.9125 0 13.5L0 5.25C0 4.8375001 0.14687502 4.484375 0.44062501 4.1906252C0.734375 3.8968751 1.0875 3.75 1.5 3.75L5.25 3.75L5.25 1.5C5.25 1.0875 5.3968754 0.734375 5.6906252 0.44062501C5.984375 0.14687502 6.3375001 0 6.75 0L8.25 0C8.6625004 0 9.015625 0.14687502 9.3093748 0.44062501C9.6031246 0.734375 9.75 1.0875 9.75 1.5L9.75 3.75L13.5 3.75C13.9125 3.75 14.265625 3.8968751 14.559375 4.1906252C14.853125 4.484375 15 4.8375001 15 5.25L15 13.5C15 13.9125 14.853125 14.265625 14.559375 14.559375C14.265625 14.853125 13.9125 15 13.5 15L1.5 15L1.5 15M1.5 13.5L13.5 13.5L13.5 13.5L13.5 13.5L13.5 5.25L13.5 5.25L13.5 5.25L9.75 5.25L9.75 5.25C9.75 5.6624999 9.6031246 6.015625 9.3093748 6.3093748C9.015625 6.6031246 8.6625004 6.75 8.25 6.75L6.75 6.75C6.3375001 6.75 5.984375 6.6031246 5.6906252 6.3093748C5.3968754 6.015625 5.25 5.6624999 5.25 5.25L5.25 5.25L1.5 5.25L1.5 5.25L1.5 5.25L1.5 13.5L1.5 13.5L1.5 13.5L1.5 13.5M3 12L7.5 12L7.5 11.6625C7.5 11.450001 7.4406252 11.253124 7.3218751 11.071875C7.203125 10.890625 7.0374999 10.75 6.8249998 10.65C6.5749998 10.537499 6.3218751 10.453125 6.0656252 10.396875C5.8093753 10.340626 5.5374999 10.3125 5.25 10.3125C4.9625001 10.3125 4.6906247 10.340626 4.4343748 10.396875C4.1781249 10.453125 3.925 10.537499 3.675 10.65C3.4624999 10.75 3.296875 10.890625 3.1781249 11.071875C3.0593748 11.253124 3 11.450001 3 11.6625L3 12L3 12M9 10.875L12 10.875L12 9.75L9 9.75L9 10.875L9 10.875M5.25 9.75C5.5625 9.75 5.828125 9.640625 6.046875 9.421875C6.265625 9.203125 6.375 8.9375 6.375 8.625C6.375 8.3125 6.265625 8.046875 6.046875 7.828125C5.828125 7.609375 5.5625 7.5 5.25 7.5C4.9375 7.5 4.671875 7.609375 4.453125 7.828125C4.234375 8.046875 4.125 8.3125 4.125 8.625C4.125 8.9375 4.234375 9.203125 4.453125 9.421875C4.671875 9.640625 4.9375 9.75 5.25 9.75L5.25 9.75M9 8.625L12 8.625L12 7.5L9 7.5L9 8.625L9 8.625M6.75 5.25L8.25 5.25L8.25 1.5L6.75 1.5L6.75 5.25L6.75 5.25M7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375L7.5 9.375"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Pilihan Divisi (FK)"
+                  class="box-border w-[451px] h-fit absolute left-[499px] top-[24px] flex flex-col gap-[6px] justify-start items-start [z-index:1]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Pilihan Divisi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Options"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[8px_16px_8px_36px] justify-center items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[20px] box-border w-full text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          -- Pilih Divisi Organisasi --
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 13.5"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[13.5px] absolute left-[13.5px] top-[12.25px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M9.75 13.5L9.75 11.25L6.75 11.25L6.75 3.75L5.25 3.75L5.25 6L0 6L0 0L5.25 0L5.25 2.25L9.75 2.25L9.75 0L15 0L15 6L9.75 6L9.75 3.75L8.25 3.75L8.25 9.75L9.75 9.75L9.75 7.5L15 7.5L15 13.5L9.75 13.5L9.75 13.5M1.5 1.5L1.5 1.5L1.5 4.5L1.5 4.5L1.5 1.5L1.5 1.5M11.25 9L11.25 9L11.25 12L11.25 12L11.25 9L11.25 9M11.25 1.5L11.25 1.5L11.25 4.5L11.25 4.5L11.25 1.5L11.25 1.5M11.25 4.5L13.5 4.5L13.5 1.5L11.25 1.5L11.25 4.5L11.25 4.5M11.25 12L13.5 12L13.5 9L11.25 9L11.25 12L11.25 12M1.5 4.5L3.75 4.5L3.75 1.5L1.5 1.5L1.5 4.5L1.5 4.5"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit h-fit absolute left-[421px] top-[10px] flex flex-col gap-0 justify-start items-start [z-index:2]"
+                    >
+                      <svg
+                        data-pencil-name="Icon"
+                        viewBox="0 0 9 5.550000190734863"
+                        preserveAspectRatio="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[9px] h-[5.55px] shrink-0 overflow-visible"
+                      >
+                        <path
+                          d="M4.5 5.5500002L0 1.05L1.05 0L4.5 3.45L7.9499998 0L9 1.05L4.5 5.5500002L4.5 5.5500002"
+                          fill="#64748bff"
+                          fill-rule="nonzero"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Nama Lengkap"
+                  class="box-border w-[451px] h-fit absolute left-[24px] top-[124px] flex flex-col gap-[6px] justify-start items-start [z-index:2]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Nama Lengkap
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_16px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          Masukkan nama lengkap beserta gelar bila ada...
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 12 12"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[12px] h-[12px] absolute left-[15px] top-[13px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M6 6C5.1750002 6 4.46875 5.7062502 3.8812499 5.1187501C3.2937498 4.53125 3 3.825 3 3C3 2.175 3.2937498 1.46875 3.8812499 0.88125002C4.46875 0.29375005 5.1750002 0 6 0C6.8249998 0 7.5312495 0.29375005 8.1187496 0.88125002C8.7062492 1.46875 9 2.175 9 3C9 3.825 8.7062492 4.53125 8.1187496 5.1187501C7.5312495 5.7062502 6.8249998 6 6 6L6 6M0 12L0 9.8999996C0 9.4749994 0.109375 9.0843744 0.328125 8.7281246C0.546875 8.3718748 0.83750004 8.1000004 1.2 7.9124999C1.975 7.5250001 2.7625 7.234375 3.5625 7.0406251C4.3625002 6.8468752 5.1750002 6.75 6 6.75C6.8249998 6.75 7.6374998 6.8468752 8.4375 7.0406251C9.2375002 7.234375 10.025001 7.5250001 10.8 7.9124999C11.1625 8.1000004 11.453125 8.3718748 11.671875 8.7281246C11.890625 9.0843744 12 9.4749994 12 9.8999996L12 12L0 12L0 12M1.5 10.5L10.5 10.5L10.5 9.8999996C10.5 9.7624998 10.465626 9.6374998 10.396875 9.5249996C10.328125 9.4124994 10.2375 9.3249998 10.125 9.2624998C9.4499998 8.9250002 8.7687502 8.671875 8.0812502 8.5031252C7.3937502 8.3343754 6.6999998 8.25 6 8.25C5.3000002 8.25 4.6062498 8.3343754 3.91875 8.5031252C3.23125 8.671875 2.55 8.9250002 1.875 9.2624998C1.7625 9.3249998 1.671875 9.4124994 1.603125 9.5249996C1.534375 9.6374998 1.5 9.7624998 1.5 9.8999996L1.5 10.5L1.5 10.5M6 4.5C6.4124999 4.5 6.765625 4.3531246 7.0593748 4.0593748C7.3531246 3.7656248 7.5 3.4124999 7.5 3C7.5 2.5875001 7.3531246 2.234375 7.0593748 1.940625C6.765625 1.6468749 6.4124999 1.5 6 1.5C5.5875001 1.5 5.234375 1.6468749 4.9406252 1.940625C4.6468754 2.234375 4.5 2.5875001 4.5 3C4.5 3.4124999 4.6468754 3.7656248 4.9406252 4.0593748C5.234375 4.3531246 5.5875001 4.5 6 4.5L6 4.5M6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3M6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Instansi / Universitas Asal"
+                  class="box-border w-[451px] h-fit absolute left-[499px] top-[124px] flex flex-col gap-[6px] justify-start items-start [z-index:3]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Instansi / Universitas Asal
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_16px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          Contoh: IPB University, UI, UGM, dsb...
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 16.5 13.5"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[16.5px] h-[13.5px] absolute left-[12.75px] top-[12.25px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M8.25 13.5L3 10.65L3 6.1500001L0 4.5L8.25 0L16.5 4.5L16.5 10.5L15 10.5L15 5.3249998L13.5 6.1500001L13.5 10.65L8.25 13.5L8.25 13.5M8.25 7.2750001L13.3875 4.5L8.25 1.725L3.1125 4.5L8.25 7.2750001L8.25 7.2750001M8.25 11.79375L12 9.7687502L12 6.9375L8.25 9L4.5 6.9375L4.5 9.7687502L8.25 11.79375L8.25 11.79375M8.25 7.2750001L8.25 7.2750001L8.25 7.2750001L8.25 7.2750001L8.25 7.2750001L8.25 7.2750001M8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996M8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996L8.25 8.9624996"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Domisili (Kota/Kabupaten)"
+                  class="box-border w-[451px] h-fit absolute left-[24px] top-[200px] flex flex-col gap-[6px] p-[0px_0px_24px_0px] justify-start items-start [z-index:4]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Domisili (Kota/Kabupaten)
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_16px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          Contoh: Kota Bogor, Jawa Barat
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 12 15"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[12px] h-[15px] absolute left-[15px] top-[11.5px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M6 7.5C6.4124999 7.5 6.765625 7.3531246 7.0593748 7.0593748C7.3531246 6.765625 7.5 6.4124999 7.5 6C7.5 5.5875001 7.3531246 5.234375 7.0593748 4.9406252C6.765625 4.6468754 6.4124999 4.5 6 4.5C5.5875001 4.5 5.234375 4.6468754 4.9406252 4.9406252C4.6468754 5.234375 4.5 5.5875001 4.5 6C4.5 6.4124999 4.6468754 6.765625 4.9406252 7.0593748C5.234375 7.3531246 5.5875001 7.5 6 7.5L6 7.5M6 13.0125C7.5250001 11.6125 8.65625 10.340625 9.3937502 9.1968746C10.13125 8.0531244 10.5 7.0374999 10.5 6.1500001C10.5 4.7875004 10.065624 3.671875 9.1968746 2.8031249C8.328125 1.9343749 7.2624998 1.5 6 1.5C4.7375002 1.5 3.671875 1.9343749 2.8031249 2.8031249C1.9343749 3.671875 1.5 4.7875004 1.5 6.1500001C1.5 7.0374999 1.8687501 8.0531244 2.60625 9.1968746C3.34375 10.340625 4.4749999 11.6125 6 13.0125L6 13.0125M6 15C3.9875 13.2875 2.484375 11.696875 1.490625 10.228125C0.49687505 8.7593746 0 7.4000001 0 6.1500001C0 4.2750001 0.6031251 2.78125 1.809375 1.66875C3.015625 0.5562501 4.4124999 0 6 0C7.5875001 0 8.984375 0.5562501 10.190625 1.66875C11.396875 2.78125 12 4.2750001 12 6.1500001C12 7.4000001 11.503124 8.7593746 10.509375 10.228125C9.515625 11.696875 8.0124998 13.2875 6 15L6 15M6 6L6 6L6 6L6 6L6 6L6 6L6 6L6 6L6 6L6 6"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Email Pribadi"
+                  class="box-border w-[451px] h-fit absolute left-[499px] top-[200px] flex flex-col gap-[6px] justify-start items-start [z-index:5]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Email Pribadi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_16px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          nama@gmail.com
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 15"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[15px] absolute left-[13.5px] top-[11.5px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M7.5 15C6.4625001 15 5.4874997 14.803125 4.5749998 14.409375C3.6624999 14.015625 2.8687499 13.48125 2.1937499 12.80625C1.51875 12.131249 0.984375 11.337501 0.59062499 10.425C0.19687498 9.5124998 0 8.5375004 0 7.5C0 6.4625001 0.19687498 5.4874997 0.59062499 4.5749998C0.984375 3.6624999 1.51875 2.8687499 2.1937499 2.1937499C2.8687499 1.51875 3.6624999 0.984375 4.5749998 0.59062499C5.4874997 0.19687498 6.4625001 0 7.5 0C8.5375004 0 9.5124998 0.19687498 10.425 0.59062499C11.337501 0.984375 12.131249 1.51875 12.80625 2.1937499C13.48125 2.8687499 14.015625 3.6624999 14.409375 4.5749998C14.803125 5.4874997 15 6.4625001 15 7.5L15 8.5874996C15 9.3249998 14.746876 9.953125 14.240625 10.471875C13.734375 10.990625 13.1125 11.25 12.375 11.25C11.9375 11.25 11.525 11.15625 11.1375 10.96875C10.75 10.78125 10.425 10.512501 10.1625 10.1625C9.8000002 10.525001 9.390625 10.796875 8.9343748 10.978125C8.4781246 11.159374 8 11.25 7.5 11.25C6.4625001 11.25 5.578125 10.884375 4.8468752 10.153125C4.1156254 9.421875 3.75 8.5375004 3.75 7.5C3.75 6.4625001 4.1156254 5.578125 4.8468752 4.8468752C5.578125 4.1156254 6.4625001 3.75 7.5 3.75C8.5375004 3.75 9.421875 4.1156254 10.153125 4.8468752C10.884375 5.578125 11.25 6.4625001 11.25 7.5L11.25 8.5874996C11.25 8.9124994 11.356251 9.1875 11.56875 9.4125004C11.78125 9.6375008 12.05 9.75 12.375 9.75C12.7 9.75 12.96875 9.6375008 13.18125 9.4125004C13.393749 9.1875 13.5 8.9124994 13.5 8.5874996L13.5 7.5C13.5 5.8249998 12.918751 4.40625 11.75625 3.2437501C10.59375 2.0812502 9.1750002 1.5 7.5 1.5C5.8249998 1.5 4.40625 2.0812502 3.2437501 3.2437501C2.0812502 4.40625 1.5 5.8249998 1.5 7.5C1.5 9.1750002 2.0812502 10.59375 3.2437501 11.75625C4.40625 12.918751 5.8249998 13.5 7.5 13.5L11.25 13.5L11.25 15L7.5 15L7.5 15M7.5 9.75C8.125 9.75 8.65625 9.53125 9.09375 9.09375C9.53125 8.65625 9.75 8.125 9.75 7.5C9.75 6.875 9.53125 6.34375 9.09375 5.90625C8.65625 5.46875 8.125 5.25 7.5 5.25C6.875 5.25 6.34375 5.46875 5.90625 5.90625C5.46875 6.34375 5.25 6.875 5.25 7.5C5.25 8.125 5.46875 8.65625 5.90625 9.09375C6.34375 9.53125 6.875 9.75 7.5 9.75L7.5 9.75"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Nomor Handphone / WhatsApp"
+                  class="box-border w-[451px] h-fit absolute left-[24px] top-[300px] flex flex-col gap-[6px] p-[0px_0px_4px_0px] justify-start items-start [z-index:6]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Nomor WhatsApp / Kontak
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_16px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          Contoh: 081234567890
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 13.5 13.5"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[13.5px] h-[13.5px] absolute left-[14.25px] top-[12.25px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M12.7125 13.5C11.15 13.5 9.6062498 13.159374 8.0812502 12.478125C6.5562501 11.796875 5.1687498 10.83125 3.91875 9.5812502C2.66875 8.3312502 1.703125 6.9437499 1.021875 5.4187498C0.34062505 3.8937497 0 2.3499999 0 0.78750002C0 0.5625 0.074999988 0.375 0.22499999 0.22499999C0.375 0.074999988 0.5625 0 0.78750002 0L3.825 0C4 0 4.15625 0.059374996 4.2937498 0.17812499C4.4312496 0.296875 4.5124998 0.43750003 4.5374999 0.60000002L5.0250001 3.2249999C5.0500002 3.425 5.0437498 3.59375 5.0062499 3.73125C4.96875 3.8687501 4.9000001 3.9875002 4.8000002 4.0875001L2.98125 5.9250002C3.23125 6.3875003 3.528125 6.8343749 3.871875 7.265625C4.2156248 7.6968751 4.59375 8.1125002 5.0062499 8.5124998C5.3937497 8.8999996 5.7999997 9.2593746 6.2249999 9.5906248C6.6500001 9.921875 7.0999999 10.225 7.5749998 10.5L9.3374996 8.7375002C9.4499998 8.625 9.5968752 8.5406246 9.7781248 8.484375C9.9593744 8.4281254 10.1375 8.4125004 10.3125 8.4375L12.9 8.9624996C13.075 9.0124998 13.21875 9.1031246 13.33125 9.234375C13.44375 9.3656254 13.5 9.5124998 13.5 9.6750002L13.5 12.7125C13.5 12.9375 13.424999 13.125 13.275 13.275C13.125 13.424999 12.9375 13.5 12.7125 13.5L12.7125 13.5M2.26875 4.5L3.5062499 3.2625L3.5062499 3.2625L3.5062499 3.2625L3.1875 1.5L3.1875 1.5L3.1875 1.5L1.51875 1.5L1.51875 1.5L1.51875 1.5C1.58125 2.0125 1.66875 2.51875 1.78125 3.01875C1.89375 3.51875 2.0562499 4.0124998 2.26875 4.5L2.26875 4.5M8.9812498 11.2125C9.46875 11.424999 9.9656248 11.59375 10.471875 11.71875C10.978126 11.84375 11.4875 11.924999 12 11.9625L12 11.9625L12 11.9625L12 10.3125L12 10.3125L12 10.3125L10.2375 9.9562502L10.2375 9.9562502L10.2375 9.9562502L8.9812498 11.2125L8.9812498 11.2125M2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5L2.26875 4.5M8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125L8.9812498 11.2125"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Periode &amp; Status Keaktifan (2 Kolom Inline)"
+                  class="box-border w-[451px] h-[64px] absolute left-[499px] top-[300px] flex flex-row gap-[16px] justify-center items-start [z-index:7]"
+                >
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border [flex:1_1_0] h-fit flex flex-col gap-[6px] p-[0px_0px_4px_0px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Label"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Tahun Bergabung
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          *
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                    >
+                      <div
+                        data-pencil-name="Input"
+                        class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[8px_16px_8px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                      >
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                        >
+                          <div
+                            data-pencil-name="Text"
+                            class="text-[14px]/[20px] box-border w-full text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                          >
+                            2026
+                          </div>
+                        </div>
+                      </div>
+                      <svg
+                        data-pencil-name="Icon"
+                        viewBox="0 0 13.5 15"
+                        preserveAspectRatio="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[13.5px] h-[15px] absolute left-[14.25px] top-[11.5px] overflow-visible [z-index:1]"
+                      >
+                        <path
+                          d="M1.5 15C1.0875 15 0.734375 14.853125 0.44062501 14.559375C0.14687502 14.265625 0 13.9125 0 13.5L0 3C0 2.5875001 0.14687502 2.234375 0.44062501 1.940625C0.734375 1.6468749 1.0875 1.5 1.5 1.5L2.25 1.5L2.25 0L3.75 0L3.75 1.5L9.75 1.5L9.75 0L11.25 0L11.25 1.5L12 1.5C12.4125 1.5 12.765625 1.6468749 13.059375 1.940625C13.353125 2.234375 13.5 2.5875001 13.5 3L13.5 13.5C13.5 13.9125 13.353125 14.265625 13.059375 14.559375C12.765625 14.853125 12.4125 15 12 15L1.5 15L1.5 15M1.5 13.5L12 13.5L12 13.5L12 13.5L12 6L1.5 6L1.5 13.5L1.5 13.5L1.5 13.5L1.5 13.5M1.5 4.5L12 4.5L12 3L12 3L12 3L1.5 3L1.5 3L1.5 3L1.5 4.5L1.5 4.5M1.5 4.5L1.5 3L1.5 3L1.5 3L1.5 3L1.5 3L1.5 3L1.5 4.5L1.5 4.5L1.5 4.5"
+                          fill="#64748bff"
+                          fill-rule="nonzero"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border [flex:1_1_0] h-fit flex flex-col gap-[6px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Label"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Status Keaktifan
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                        >
+                          *
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-full h-[42px] shrink-0 flex flex-row gap-[12px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Label"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] p-[6px_12px] justify-start items-center bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[8px]"
+                      >
+                        <div
+                          data-pencil-name="Input"
+                          class="box-border w-[16px] shrink-0 h-[16px] flex flex-col gap-0 p-[0px_3.2px] justify-center items-start bg-[#ffffffff] [border:1px_solid_#00652cff] rounded-[50px]"
+                        >
+                          <div
+                            data-pencil-name="Input:checked"
+                            class="box-border w-[9.6px] h-[9.6px] shrink-0 bg-[#00652cff] rounded-[50px]"
+                          ></div>
+                        </div>
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-fit shrink-0 h-fit flex flex-row gap-[6px] justify-start items-center"
+                        >
+                          <div
+                            data-pencil-name="Background"
+                            class="box-border w-[6px] shrink-0 h-[6px] bg-[#15803dff] rounded-[9999px]"
+                          ></div>
+                          <div
+                            data-pencil-name="Text"
+                            class="text-[12px]/[16px] box-border text-[#166534ff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                          >
+                            Aktif
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Label"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] p-[6px_12px] justify-start items-center bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[8px]"
+                      >
+                        <div
+                          data-pencil-name="Input"
+                          class="box-border w-[16px] shrink-0 h-[16px] bg-[#ffffffff] [border:1px_solid_#767676ff] rounded-[50px]"
+                        ></div>
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                        >
+                          <div
+                            data-pencil-name="Text"
+                            class="text-[12px]/[16px] box-border text-[#475569ff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                          >
+                            Nonaktif
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Bagian 2: Kategori Kepengurusan (Disjoint Constraint Selector)"
+              class="box-border w-full h-fit shrink-0 [box-shadow:0px_1px_1.75px_#0000000d] flex flex-col gap-[24px] p-[0px_0px_24px_0px] justify-start items-center bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[12px] overflow-hidden"
+            >
+              <div
+                data-pencil-name="Overlay+HorizontalBorder"
+                class="box-border w-full h-fit shrink-0 flex flex-row gap-[215.15px] p-[16px_24px] justify-between items-center bg-[#f8fafc5c] [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#e2e8f0ff]"
+              >
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Background"
+                    class="box-border w-[28px] shrink-0 h-[28px] flex flex-row gap-0 justify-center items-center bg-[#15803dff] rounded-[9999px]"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[11px]/[14px] box-border text-[#ffffffff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-center [white-space:nowrap]"
+                    >
+                      2
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-[524.05px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Heading 2"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[16px]/[24px] box-border text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Kategori Kepengurusan
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-[926px] h-fit shrink-0 flex flex-row gap-[16px] justify-center items-start"
+              >
+                <div
+                  data-pencil-name="Label - Selector Opsi A: Pengurus Pusat"
+                  class="box-border [flex:1_1_0] h-fit [box-shadow:0px_1px_1.75px_#0000000d] flex flex-col gap-0 p-[24px_24px_41.5px_24px] justify-start items-start bg-[#eff4ffff] [border:2px_solid_#1e40afff] rounded-[12px]"
+                >
+                  <div
+                    data-pencil-name="Margin"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[0px_0px_8px_0px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[152.23px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Background"
+                          class="box-border w-[40px] shrink-0 h-[40px] flex flex-row gap-0 justify-center items-center bg-[#dbeafeff] rounded-[8px]"
+                        >
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                          >
+                            <svg
+                              data-pencil-name="Icon"
+                              viewBox="0 0 20 18"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              class="box-border w-[20px] h-[18px] shrink-0 overflow-visible"
+                            >
+                              <path
+                                d="M0 18L0 0L10 0L10 4L20 4L20 18L0 18L0 18M2 16L8 16L8 14L2 14L2 16L2 16M2 12L8 12L8 10L2 10L2 12L2 12M2 8L8 8L8 6L2 6L2 8L2 8M2 4L8 4L8 2L2 2L2 4L2 4M10 16L18 16L18 6L10 6L10 16L10 16M12 10L12 8L16 8L16 10L12 10L12 10M12 14L12 12L16 12L16 14L12 14L12 14"
+                                fill="#1e40afff"
+                                fill-rule="nonzero"
+                              ></path>
+                            </svg>
+                          </div>
+                        </div>
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-[178.77px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                        >
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                          >
+                            <div
+                              data-pencil-name="Text"
+                              class="text-[16px]/[24px] box-border text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                            >
+                              Pengurus Pusat
+                            </div>
+                          </div>
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                          >
+                            <div
+                              data-pencil-name="Text"
+                              class="text-[11px]/[14px] box-border text-[#1e40afff] font-[Inter,system-ui,sans-serif] font-medium tracking-[0.22px] text-left [white-space:nowrap]"
+                            >
+                              Dewan Pengurus Nasional (DPN)
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Background"
+                        class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 justify-center items-center bg-[#1e40afff] rounded-[9999px]"
+                      >
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                        >
+                          <svg
+                            data-pencil-name="Icon"
+                            viewBox="0 0 10.866666793823242 8.016666412353516"
+                            preserveAspectRatio="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="box-border w-[10.867px] h-[8.017px] shrink-0 overflow-visible"
+                          >
+                            <path
+                              d="M3.8 8.0166664L0 4.2166667L0.94999999 3.2666667L3.8 6.1166668L9.916667 0L10.866667 0.94999999L3.8 8.0166664L3.8 8.0166664"
+                              fill="#ffffffff"
+                              fill-rule="nonzero"
+                            ></path>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[12px]/[20px] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                    >
+                      Memiliki relasi hierarkis langsung ke Dewan Pengurus Nasional, email
+                      <br />
+                      organisasi resmi @greengeneration.id, serta struktur atasan manajer.
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Label - Selector Opsi B: Pengurus Daerah"
+                  class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[24px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[12px]"
+                >
+                  <div
+                    data-pencil-name="Margin"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[0px_0px_8px_0px] justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-[153.16px] justify-between items-start"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] justify-start items-center"
+                      >
+                        <div
+                          data-pencil-name="Background"
+                          class="box-border w-[40px] shrink-0 h-[40px] flex flex-row gap-0 justify-center items-center bg-[#fef3c7ff] rounded-[8px]"
+                        >
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                          >
+                            <svg
+                              data-pencil-name="Icon"
+                              viewBox="0 0 20 20"
+                              preserveAspectRatio="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                              class="box-border w-[20px] h-[20px] shrink-0 overflow-visible"
+                            >
+                              <path
+                                d="M10 20C8.6166668 20 7.3166666 19.737499 6.0999999 19.2125C4.8833332 18.6875 3.8249998 17.975 2.925 17.075001C2.0250001 16.175001 1.3125 15.116667 0.78750002 13.9C0.26250005 12.683332 0 11.383333 0 10C0 8.6166668 0.26250005 7.3166666 0.78750002 6.0999999C1.3125 4.8833332 2.0250001 3.8249998 2.925 2.925C3.8249998 2.0250001 4.8833332 1.3125 6.0999999 0.78750002C7.3166666 0.26250005 8.6166668 0 10 0C11.383333 0 12.683332 0.26250005 13.9 0.78750002C15.116667 1.3125 16.175001 2.0250001 17.075001 2.925C17.975 3.8249998 18.6875 4.8833332 19.2125 6.0999999C19.737499 7.3166666 20 8.6166668 20 10C20 11.383333 19.737499 12.683332 19.2125 13.9C18.6875 15.116667 17.975 16.175001 17.075001 17.075001C16.175001 17.975 15.116667 18.6875 13.9 19.2125C12.683332 19.737499 11.383333 20 10 20L10 20M9 17.950001L9 16C8.4499998 16 7.979167 15.804167 7.5875001 15.4125C7.1958332 15.020834 7 14.55 7 14L7 13L2.2 8.1999998C2.1500001 8.5 2.1041667 8.8000002 2.0625 9.1000004C2.0208333 9.4000006 2 9.6999998 2 10C2 12.016666 2.6624999 13.783334 3.9875 15.3C5.3125 16.816668 6.9833336 17.700001 9 17.950001L9 17.950001M15.9 15.4C16.583332 14.65 17.104166 13.8125 17.4625 12.8875C17.820833 11.9625 18 11 18 10C18 8.3666668 17.545834 6.875 16.637501 5.5250001C15.729167 4.1750002 14.516666 3.1999998 13 2.5999999L13 3C13 3.55 12.804167 4.020833 12.4125 4.4124999C12.020834 4.8041668 11.55 5 11 5L9 5L9 7C9 7.2833333 8.9041662 7.5208335 8.7124996 7.7125001C8.520833 7.9041667 8.2833338 8 8 8L6 8L6 10L12 10C12.283334 10 12.520833 10.095834 12.7125 10.2875C12.904166 10.479167 13 10.716666 13 11L13 14L14 14C14.433333 14 14.825 14.129167 15.175 14.3875C15.525001 14.645833 15.766666 14.983333 15.9 15.4L15.9 15.4"
+                                fill="#92400eff"
+                                fill-rule="nonzero"
+                              ></path>
+                            </svg>
+                          </div>
+                        </div>
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-[179.84px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                        >
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                          >
+                            <div
+                              data-pencil-name="Text"
+                              class="text-[16px]/[24px] box-border text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                            >
+                              Pengurus Daerah
+                            </div>
+                          </div>
+                          <div
+                            data-pencil-name="Container"
+                            class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                          >
+                            <div
+                              data-pencil-name="Text"
+                              class="text-[11px]/[14px] box-border text-[#92400eff] font-[Inter,system-ui,sans-serif] font-medium tracking-[0.22px] text-left [white-space:nowrap]"
+                            >
+                              Koordinator &amp; Pengurus Regional
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Border"
+                        class="box-border w-[24px] shrink-0 h-[24px] flex flex-row gap-0 justify-center items-center [border:1px_solid_#e2e8f0ff] rounded-[9999px]"
+                      >
+                        <div
+                          data-pencil-name="Container"
+                          class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                        >
+                          <svg
+                            data-pencil-name="Icon"
+                            viewBox="0 0 10.866666793823242 8.016666412353516"
+                            preserveAspectRatio="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="box-border w-[10.867px] h-[8.017px] shrink-0 overflow-visible"
+                          >
+                            <path
+                              d="M3.8 8.0166664L0 4.2166667L0.94999999 3.2666667L3.8 6.1166668L9.916667 0L10.866667 0.94999999L3.8 8.0166664L3.8 8.0166664"
+                              fill="none"
+                              stroke-width="1"
+                            ></path>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[12px]/[20px] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                    >
+                      Menjalankan program regional pada tingkat Provinsi/Kota,
+                      <br />
+                      berkoordinasi dengan pengurus cabang GG Daerah di seluruh
+                      <br />
+                      Indonesia.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="SUBCLASS PANEL 1: PENGURUS PUSAT (Default Active)"
+              class="box-border w-full h-[282px] shrink-0 [box-shadow:0px_1px_1.75px_#0000000d] flex flex-col gap-0 justify-start items-start bg-[#ffffffff] rounded-[12px] overflow-hidden"
+            >
+              <div
+                data-pencil-name="Overlay+HorizontalBorder"
+                class="box-border w-full h-fit shrink-0 flex flex-row gap-[495.97px] p-[16px_24px] justify-between items-center bg-[#eff4ff29] [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#e2e8f0ff]"
+              >
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[10px] justify-start items-center"
+                >
+                  <div
+                    data-pencil-name="Background"
+                    class="box-border w-[28px] shrink-0 h-[28px] flex flex-row gap-0 justify-center items-center bg-[#dbeafeff] rounded-[9999px]"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[11px]/[14px] box-border text-[#1e40afff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-center [white-space:nowrap]"
+                    >
+                      3A
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-[289.44px] shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Heading 2"
+                      class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[16px]/[24px] box-border text-[#1e40afff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        Atribut Spesifik: Pengurus Pusat
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Paragraph"
+                      class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[11px]/[14px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                      >
+                        Disimpan ke entitas subclass 
+                      </div>
+                      <div
+                        data-pencil-name="Code → tb_pengurus_pusat"
+                        class="text-[12px]/[16px] box-border text-[#64748bff] font-['JetBrains_Mono',system-ui,sans-serif] font-medium tracking-[0.22px] text-left [white-space:nowrap]"
+                      >
+                        tb_pengurus_pusat
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-full h-[294px] shrink-0 relative"
+              >
+                <div
+                  data-pencil-name="Email Organisasi Resmi (@greengeneration.id)"
+                  class="box-border w-[449.5px] h-fit absolute left-[24px] top-[24px] flex flex-col gap-[6px] justify-start items-start [z-index:0]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Email Resmi Organisasi
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Input"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[9px_192px_9px_36px] justify-start items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[normal] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          nama.pengurus
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 12"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[12px] absolute left-[13.5px] top-[13px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M1.5 12C1.0875 12 0.734375 11.853125 0.44062501 11.559375C0.14687502 11.265625 0 10.9125 0 10.5L0 1.5C0 1.0875 0.14687502 0.734375 0.44062501 0.44062501C0.734375 0.14687502 1.0875 0 1.5 0L13.5 0C13.9125 0 14.265625 0.14687502 14.559375 0.44062501C14.853125 0.734375 15 1.0875 15 1.5L15 10.5C15 10.9125 14.853125 11.265625 14.559375 11.559375C14.265625 11.853125 13.9125 12 13.5 12L1.5 12L1.5 12M1.5 10.5L13.5 10.5L13.5 10.5L13.5 10.5L13.5 3L1.5 3L1.5 10.5L1.5 10.5L1.5 10.5L1.5 10.5M6.7125001 9.4125004L4.0500002 6.75L5.1374998 5.6624999L6.7125001 7.2375002L9.8625002 4.0875001L10.95 5.1750002L6.7125001 9.4125004L6.7125001 9.4125004M1.5 10.5L1.5 10.5L1.5 10.5L1.5 10.5L1.5 1.5L1.5 1.5L1.5 1.5L1.5 1.5L1.5 1.5L1.5 1.5L1.5 10.5L1.5 10.5L1.5 10.5L1.5 10.5"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                    <div
+                      data-pencil-name="Background+Border"
+                      class="box-border w-fit h-fit absolute left-[282.69px] top-[8px] flex flex-col gap-0 p-[2px_8px] justify-start items-start bg-[#f8fafcff] [border:1px_solid_#e2e8f0ff] rounded-[4px] [z-index:2]"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#00652cff] font-['JetBrains_Mono',system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+                      >
+                        @greengeneration.id
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[12px]/[18px] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                    >
+                      Domain email resmi untuk akses sistem intranet dan Google Workspace DPN.
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Jabatan Pengurus Pusat"
+                  class="box-border w-[449.5px] h-fit absolute left-[497.5px] top-[24px] flex flex-col gap-[6px] justify-start items-start [z-index:1]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[4px] justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                      >
+                        Jabatan Pengurus Pusat
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[12px]/[16px] box-border text-[#dc2626ff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                      >
+                        *
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Options"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[8px_16px_8px_36px] justify-center items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[20px] box-border w-full text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          -- Pilih Jabatan DPN --
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 12 15.75"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[12px] h-[15.75px] absolute left-[15px] top-[11.5px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M4.2562499 8.7749996L4.9124999 6.6374998L3.1875 5.25L5.3249998 5.25L6 3.1500001L6.6750002 5.25L8.8125 5.25L7.0687499 6.6374998L7.7249999 8.7749996L6 7.4437499L4.2562499 8.7749996L4.2562499 8.7749996M1.5 15.75L1.5 9.9562502C1.025 9.4312506 0.65625 8.8312502 0.39375001 8.15625C0.13125002 7.4812498 0 6.7624998 0 6C0 4.3249998 0.58124995 2.90625 1.74375 1.74375C2.90625 0.58124995 4.3249998 0 6 0C7.6750002 0 9.09375 0.58124995 10.25625 1.74375C11.418751 2.90625 12 4.3249998 12 6C12 6.7624998 11.86875 7.4812498 11.60625 8.15625C11.34375 8.8312502 10.975 9.4312506 10.5 9.9562502L10.5 15.75L6 14.25L1.5 15.75L1.5 15.75M6 10.5C7.25 10.5 8.3125 10.0625 9.1875 9.1875C10.0625 8.3125 10.5 7.25 10.5 6C10.5 4.75 10.0625 3.6875 9.1875 2.8125C8.3125 1.9375 7.25 1.5 6 1.5C4.75 1.5 3.6875 1.9375 2.8125 2.8125C1.9375 3.6875 1.5 4.75 1.5 6C1.5 7.25 1.9375 8.3125 2.8125 9.1875C3.6875 10.0625 4.75 10.5 6 10.5L6 10.5M3 13.51875L6 12.75L9 13.51875L9 11.19375C8.5625 11.44375 8.0906248 11.640625 7.5843749 11.784375C7.078125 11.928125 6.5500002 12 6 12C5.4499998 12 4.921875 11.928125 4.4156251 11.784375C3.9093752 11.640625 3.4375 11.44375 3 11.19375L3 13.51875L3 13.51875M6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625L6 12.35625"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit h-fit absolute left-[419.5px] top-[10px] flex flex-col gap-0 justify-start items-start [z-index:2]"
+                    >
+                      <svg
+                        data-pencil-name="Icon"
+                        viewBox="0 0 9 5.550000190734863"
+                        preserveAspectRatio="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[9px] h-[5.55px] shrink-0 overflow-visible"
+                      >
+                        <path
+                          d="M4.5 5.5500002L0 1.05L1.05 0L4.5 3.45L7.9499998 0L9 1.05L4.5 5.5500002L4.5 5.5500002"
+                          fill="#64748bff"
+                          fill-rule="nonzero"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[12px]/[18px] box-border w-full text-[#64748bff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                    >
+                      Posisi dalam struktur hierarki organisasi pusat.
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Manajer Atasan (id_manager - Relasi Rekursif)"
+                  class="box-border w-[923px] h-fit absolute left-[24px] top-[124px] flex flex-col gap-[6px] justify-start items-start [z-index:2]"
+                >
+                  <div
+                    data-pencil-name="Label"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-[386.47px] justify-between items-center"
+                  >
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-row gap-[4px] justify-start items-center"
+                    >
+                      <div
+                        data-pencil-name="Paragraph"
+                        class="box-border w-fit shrink-0 h-fit flex flex-row gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          Manajer Atasan Langsung (
+                        </div>
+                        <div
+                          data-pencil-name="Code → id_manager"
+                          class="text-[12px]/[16px] box-border text-[#0f172aff] font-['JetBrains_Mono',system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          id_manager
+                        </div>
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#0f172aff] font-[Inter,system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                        >
+                          )
+                        </div>
+                      </div>
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[12px]/[16px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                        >
+                          (Opsional jika Direktur / Top-Level)
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                    >
+                      <div
+                        data-pencil-name="Text"
+                        class="text-[11px]/[14px] box-border text-[#1e40afff] font-[Inter,system-ui,sans-serif] font-semibold tracking-[0.22px] text-left [white-space:nowrap]"
+                      >
+                        Relasi Rekursif 1:N
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-full h-fit shrink-0 flex flex-row gap-0 justify-start items-center relative"
+                  >
+                    <div
+                      data-pencil-name="Options"
+                      class="box-border [flex:1_1_0] h-fit flex flex-col gap-0 p-[8px_16px_8px_36px] justify-center items-start bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px] overflow-hidden relative [z-index:0]"
+                    >
+                      <div
+                        data-pencil-name="Container"
+                        class="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-start"
+                      >
+                        <div
+                          data-pencil-name="Text"
+                          class="text-[14px]/[20px] box-border w-full text-[#0f172aff] font-['Plus_Jakarta_Sans',system-ui,sans-serif] font-normal text-left"
+                        >
+                          -- Tanpa Atasan (Top Level / Direktur Eksekutif) --
+                        </div>
+                      </div>
+                    </div>
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 12"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[12px] absolute left-[13.5px] top-[13px] overflow-visible [z-index:1]"
+                    >
+                      <path
+                        d="M11.25 8.25C10.725 8.25 10.28125 8.0687504 9.9187498 7.7062502C9.5562496 7.34375 9.375 6.9000001 9.375 6.375C9.375 5.8499999 9.5562496 5.40625 9.9187498 5.0437498C10.28125 4.6812496 10.725 4.5 11.25 4.5C11.775 4.5 12.21875 4.6812496 12.58125 5.0437498C12.94375 5.40625 13.125 5.8499999 13.125 6.375C13.125 6.9000001 12.94375 7.34375 12.58125 7.7062502C12.21875 8.0687504 11.775 8.25 11.25 8.25L11.25 8.25M7.5 12L7.5 10.95C7.5 10.65 7.578125 10.371876 7.734375 10.115625C7.890625 9.859375 8.1124992 9.6750002 8.3999996 9.5625C8.8499994 9.375 9.3156252 9.234375 9.796875 9.140625C10.278125 9.046875 10.7625 9 11.25 9C11.7375 9 12.221875 9.046875 12.703125 9.140625C13.184375 9.234375 13.650001 9.375 14.1 9.5625C14.387501 9.6750002 14.609375 9.859375 14.765625 10.115625C14.921875 10.371876 15 10.65 15 10.95L15 12L7.5 12L7.5 12M6 6C5.1750002 6 4.46875 5.7062502 3.8812499 5.1187501C3.2937498 4.53125 3 3.825 3 3C3 2.175 3.2937498 1.46875 3.8812499 0.88125002C4.46875 0.29375005 5.1750002 0 6 0C6.8249998 0 7.5312495 0.29375005 8.1187496 0.88125002C8.7062492 1.46875 9 2.175 9 3C9 3.825 8.7062492 4.53125 8.1187496 5.1187501C7.5312495 5.7062502 6.8249998 6 6 6L6 6M6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3L6 3M0 12L0 9.8999996C0 9.4749994 0.10624999 9.0843744 0.31874999 8.7281246C0.53125 8.3718748 0.82500005 8.1000004 1.2 7.9124999C1.95 7.5374999 2.7281251 7.25 3.534375 7.0500002C4.3406248 6.8500004 5.1624999 6.75 6 6.75C6.4375 6.75 6.875 6.7875004 7.3125 6.8625002C7.75 6.9375 8.1875 7.0250001 8.625 7.125C8.4125004 7.3375001 8.1999998 7.5499997 7.9875002 7.7624998C7.7750001 7.9749999 7.5625 8.1875 7.3499999 8.3999996C7.125 8.3374996 6.9000001 8.296875 6.6750002 8.2781248C6.4500003 8.2593746 6.2249999 8.25 6 8.25C5.2750001 8.25 4.5656252 8.3374996 3.871875 8.5124998C3.1781249 8.6875 2.5125 8.9375 1.875 9.2624998C1.75 9.3249998 1.65625 9.4124994 1.59375 9.5249996C1.53125 9.6374998 1.5 9.7624998 1.5 9.8999996L1.5 10.5L6 10.5L6 12L0 12L0 12M6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5L6 10.5M6 4.5C6.4124999 4.5 6.765625 4.3531246 7.0593748 4.0593748C7.3531246 3.7656248 7.5 3.4124999 7.5 3C7.5 2.5875001 7.3531246 2.234375 7.0593748 1.940625C6.765625 1.6468749 6.4124999 1.5 6 1.5C5.5875001 1.5 5.234375 1.6468749 4.9406252 1.940625C4.6468754 2.234375 4.5 2.5875001 4.5 3C4.5 3.4124999 4.6468754 3.7656248 4.9406252 4.0593748C5.234375 4.3531246 5.5875001 4.5 6 4.5L6 4.5"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                    <div
+                      data-pencil-name="Container"
+                      class="box-border w-fit h-fit absolute left-[893px] top-[10px] flex flex-col gap-0 justify-start items-start [z-index:2]"
+                    >
+                      <svg
+                        data-pencil-name="Icon"
+                        viewBox="0 0 9 5.550000190734863"
+                        preserveAspectRatio="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="box-border w-[9px] h-[5.55px] shrink-0 overflow-visible"
+                      >
+                        <path
+                          d="M4.5 5.5500002L0 1.05L1.05 0L4.5 3.45L7.9499998 0L9 1.05L4.5 5.5500002L4.5 5.5500002"
+                          fill="#64748bff"
+                          fill-rule="nonzero"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="Action Buttons Footer Toolbar"
+              class="box-border w-full h-fit shrink-0 flex flex-row gap-[412.44px] p-[8px_0px_24px_0px] justify-between items-center"
+            >
+              <div
+                data-pencil-name="Link"
+                class="box-border w-fit shrink-0 h-fit [box-shadow:0px_1px_1.75px_#0000000d] flex flex-row gap-[8px] p-[10px_24px] justify-start items-center bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px]"
+              >
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                >
+                  <svg
+                    data-pencil-name="Icon"
+                    viewBox="0 0 12 12"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[12px] h-[12px] shrink-0 overflow-visible"
+                  >
+                    <path
+                      d="M2.8687501 6.75L7.0687499 10.95L6 12L0 6L6 0L7.0687499 1.05L2.8687501 5.25L12 5.25L12 6.75L2.8687501 6.75L2.8687501 6.75"
+                      fill="#64748bff"
+                      fill-rule="nonzero"
+                    ></path>
+                  </svg>
+                </div>
+                <div
+                  data-pencil-name="Container"
+                  class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+                >
+                  <div
+                    data-pencil-name="Text"
+                    class="text-[14px]/[20px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+                  >
+                    Batal &amp; Kembali
+                  </div>
+                </div>
+              </div>
+              <div
+                data-pencil-name="Container"
+                class="box-border w-fit shrink-0 h-fit flex flex-row gap-[12px] justify-start items-center"
+              >
+                <div
+                  data-pencil-name="Button"
+                  class="box-border w-fit shrink-0 h-fit flex flex-row gap-[8px] p-[10px_16px] justify-start items-center bg-[#ffffffff] [border:1px_solid_#e2e8f0ff] rounded-[8px]"
+                >
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-center"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 12 12"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[12px] h-[12px] shrink-0 overflow-visible"
+                    >
+                      <path
+                        d="M6 12C4.3249998 12 2.90625 11.418751 1.74375 10.25625C0.58124995 9.09375 0 7.6750002 0 6C0 4.3249998 0.58124995 2.90625 1.74375 1.74375C2.90625 0.58124995 4.3249998 0 6 0C6.8625002 0 7.6875005 0.17812502 8.4750004 0.53437501C9.2625008 0.890625 9.9375 1.4 10.5 2.0625L10.5 0L12 0L12 5.25L6.75 5.25L6.75 3.75L9.8999996 3.75C9.5 3.05 8.953125 2.5 8.2593746 2.0999999C7.5656247 1.6999999 6.8125 1.5 6 1.5C4.75 1.5 3.6875 1.9375 2.8125 2.8125C1.9375 3.6875 1.5 4.75 1.5 6C1.5 7.25 1.9375 8.3125 2.8125 9.1875C3.6875 10.0625 4.75 10.5 6 10.5C6.9625001 10.5 7.8312497 10.225 8.6062498 9.6750002C9.3812494 9.125 9.9250002 8.3999996 10.2375 7.5L11.8125 7.5C11.4625 8.8249998 10.75 9.90625 9.6750002 10.74375C8.6000004 11.581249 7.375 12 6 12L6 12"
+                        fill="#64748bff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[12px]/[16px] box-border text-[#64748bff] font-[Inter,system-ui,sans-serif] font-medium text-center [white-space:nowrap]"
+                    >
+                      Reset Form
+                    </div>
+                  </div>
+                </div>
+                <div
+                  data-pencil-name="Button"
+                  class="box-border w-fit shrink-0 h-fit [box-shadow:0px_1px_1.75px_#0000000d] flex flex-row gap-[8px] p-[10px_32px] justify-start items-center bg-[#15803dff] rounded-[8px]"
+                >
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-center"
+                  >
+                    <svg
+                      data-pencil-name="Icon"
+                      viewBox="0 0 15 15"
+                      preserveAspectRatio="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="box-border w-[15px] h-[15px] shrink-0 overflow-visible"
+                    >
+                      <path
+                        d="M15 3.3333333L15 13.333333C15 13.791666 14.836806 14.184028 14.510417 14.510417C14.184028 14.836806 13.791666 15 13.333333 15L1.6666666 15C1.2083333 15 0.81597221 14.836806 0.48958334 14.510417C0.16319445 14.184028 0 13.791666 0 13.333333L0 1.6666666C0 1.2083333 0.16319445 0.81597221 0.48958334 0.48958334C0.81597221 0.16319445 1.2083333 0 1.6666666 0L11.666667 0L15 3.3333333L15 3.3333333M13.333333 4.0416665L10.958333 1.6666666L1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 13.333333L1.6666666 13.333333L1.6666666 13.333333L13.333333 13.333333L13.333333 13.333333L13.333333 13.333333L13.333333 4.0416665L13.333333 4.0416665M7.5 12.5C8.1944447 12.5 8.7847223 12.256944 9.270833 11.770833C9.7569437 11.284722 10 10.694445 10 10C10 9.3055553 9.7569437 8.7152777 9.270833 8.229167C8.7847223 7.7430558 8.1944447 7.5 7.5 7.5C6.8055553 7.5 6.2152777 7.7430558 5.7291665 8.229167C5.2430553 8.7152777 5 9.3055553 5 10C5 10.694445 5.2430553 11.284722 5.7291665 11.770833C6.2152777 12.256944 6.8055553 12.5 7.5 12.5L7.5 12.5M2.5 5.8333335L10 5.8333335L10 2.5L2.5 2.5L2.5 5.8333335L2.5 5.8333335M1.6666666 4.0416665L1.6666666 13.333333L1.6666666 13.333333L1.6666666 13.333333L1.6666666 13.333333L1.6666666 13.333333L1.6666666 13.333333L1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 1.6666666L1.6666666 4.0416665L1.6666666 4.0416665"
+                        fill="#ffffffff"
+                        fill-rule="nonzero"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div
+                    data-pencil-name="Container"
+                    class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-center"
+                  >
+                    <div
+                      data-pencil-name="Text"
+                      class="text-[14px]/[20px] box-border text-[#ffffffff] font-[Inter,system-ui,sans-serif] font-semibold text-center [white-space:nowrap]"
+                    >
+                      Simpan Data Pengurus
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

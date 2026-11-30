@@ -1,0 +1,8 @@
+docs/
+frontend-reference/
+screenshots/
+sql/
+.env
+.env.local
+.env.example
+README.md
