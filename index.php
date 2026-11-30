@@ -53,12 +53,12 @@ $page_title = 'Dashboard Kepengurusan GGI';
 $page_description = 'Ringkasan data pengurus, struktur pusat-daerah, dan distribusi divisi Green Generation Indonesia.';
 require __DIR__ . '/layout/header.php';
 ?>
-<div class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-6">
+<div class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
   <?php foreach ($kpiCards as [$label, $value, $iconClass, $iconSvg]): ?>
     <div class="card card-hover p-4 sm:p-5">
       <div class="flex items-start justify-between gap-2 sm:gap-3">
-        <div class="min-w-0">
-          <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wide text-slate-500 truncate"><?= e($label) ?></p>
+        <div class="min-w-0 flex-1">
+          <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wide text-slate-500 leading-tight"><?= e($label) ?></p>
           <p class="mt-1.5 sm:mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900"><?= $value ?></p>
         </div>
         <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center shrink-0 <?= $iconClass ?>">
