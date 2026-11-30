@@ -1,7 +1,12 @@
 {
+  "outputDirectory": "public",
   "functions": {
-    "**/*.php": {
-      "runtime": "vercel-php@0.7.3"
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.3",
+      "includeFiles": "{index.php,config/**,layout/**,divisi/**,pengurus/**,gg_daerah/**,persebaran/**,org_chart/**,assets/data/wilayah-indonesia.json}"
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.php" }
+  ]
 }
