@@ -1,12 +1,17 @@
 {
-  "outputDirectory": "public",
-  "functions": {
-    "api/index.php": {
-      "runtime": "vercel-php@0.7.3",
-      "includeFiles": "{index.php,config/**,layout/**,divisi/**,pengurus/**,gg_daerah/**,persebaran/**,org_chart/**,assets/data/wilayah-indonesia.json}"
+  "services": {
+    "web": {
+      "runtime": "container",
+      "root": ".",
+      "entrypoint": "Dockerfile.vercel"
     }
   },
   "rewrites": [
-    { "source": "/(.*)", "destination": "/api/index.php" }
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "web"
+      }
+    }
   ]
 }

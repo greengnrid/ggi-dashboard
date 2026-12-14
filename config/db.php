@@ -124,7 +124,7 @@ function current_url(): string
 function base_url(string $path = ''): string
 {
     $script = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/');
-    if (preg_match('#^(.*?)/(?:pengurus|divisi|gg_daerah|persebaran|org_chart)/[^/]+$#', $script, $matches)) {
+    if (preg_match('#^(.*?)/(?:pengurus|divisi|gg_daerah|persebaran|org_chart|kpi|tugas)/[^/]+$#', $script, $matches)) {
         $base = $matches[1];
     } else {
         $base = rtrim(str_replace('\\', '/', dirname($script)), '/.');

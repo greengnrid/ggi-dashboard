@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
-require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../config/auth.php';
+$authUser = require_login();
 
 $scriptPath = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/');
 $inPengurus = strpos($scriptPath, '/pengurus/') !== false;
@@ -8,13 +9,28 @@ $inDivisi = strpos($scriptPath, '/divisi/') !== false;
 $inGgDaerah = strpos($scriptPath, '/gg_daerah/') !== false;
 $inPersebaran = strpos($scriptPath, '/persebaran/') !== false;
 $inOrgChart = strpos($scriptPath, '/org_chart/') !== false;
+$inKpi = strpos($scriptPath, '/kpi/') !== false;
+$inTugas = strpos($scriptPath, '/tugas/') !== false;
+$inAkun = basename($scriptPath) === 'akun.php';
 
 $nav = [
     [
         'label' => 'Dashboard',
         'href' => base_url('index.php'),
-        'active' => !$inPengurus && !$inDivisi && !$inGgDaerah && !$inPersebaran && !$inOrgChart && basename($scriptPath) === 'index.php',
+        'active' => !$inPengurus && !$inDivisi && !$inGgDaerah && !$inPersebaran && !$inOrgChart && !$inKpi && !$inTugas && !$inAkun && basename($scriptPath) === 'index.php',
         'icon' => '<svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>',
+    ],
+    [
+        'label' => 'KPI Divisi',
+        'href' => base_url('kpi/index.php'),
+        'active' => $inKpi,
+        'icon' => '<svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>',
+    ],
+    [
+        'label' => 'Penugasan',
+        'href' => base_url('tugas/index.php'),
+        'active' => $inTugas,
+        'icon' => '<svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>',
     ],
     [
         'label' => 'Data Pengurus',
@@ -120,6 +136,16 @@ body{font-family:Inter,system-ui,sans-serif;background:#f4f7f5;color:#0f172a;-we
         <span><?= e($item['label']) ?></span>
       </a>
     <?php endforeach; ?>
+    <div class="pt-2 mt-2 border-t border-slate-200 flex items-center justify-between gap-2 px-2">
+      <div class="min-w-0">
+        <div class="text-xs font-bold text-slate-800 truncate"><?= e($authUser['nama_lengkap'] ?? $authUser['email']) ?></div>
+        <div class="text-[11px] text-slate-500 truncate"><?= e(user_display_role_label($authUser)) ?></div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <a href="<?= e(base_url('akun.php')) ?>" class="btn btn-secondary btn-sm">Akun</a>
+        <a href="<?= e(base_url('logout.php')) ?>" class="btn btn-danger btn-sm">Keluar</a>
+      </div>
+    </div>
   </div>
 
   <!-- Desktop & tablet sidebar -->
@@ -143,6 +169,20 @@ body{font-family:Inter,system-ui,sans-serif;background:#f4f7f5;color:#0f172a;-we
         </a>
       <?php endforeach; ?>
     </nav>
+
+    <div class="mt-auto pt-4 border-t border-slate-200/80 space-y-2">
+      <div class="rounded-xl bg-slate-50 border border-slate-200/70 p-3">
+        <p class="text-xs font-bold text-slate-900 truncate"><?= e($authUser['nama_lengkap'] ?? 'Administrator') ?></p>
+        <p class="text-[11px] text-slate-500 truncate mt-0.5"><?= e($authUser['email']) ?></p>
+        <span class="inline-block mt-1.5 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-100 text-emerald-800 max-w-full truncate">
+          <?= e(user_display_role_label($authUser)) ?>
+        </span>
+      </div>
+      <div class="grid grid-cols-2 gap-1.5">
+        <a href="<?= e(base_url('akun.php')) ?>" class="btn btn-secondary btn-sm text-xs justify-center <?= $inAkun ? '!bg-emerald-50 !text-emerald-800 !border-emerald-200' : '' ?>">Akun</a>
+        <a href="<?= e(base_url('logout.php')) ?>" class="btn btn-danger btn-sm text-xs justify-center">Keluar</a>
+      </div>
+    </div>
   </aside>
 
   <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full">

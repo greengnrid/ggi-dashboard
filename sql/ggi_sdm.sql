@@ -4,6 +4,10 @@ CREATE DATABASE IF NOT EXISTS ggi_sdm CHARACTER SET utf8mb4 COLLATE utf8mb4_unic
 USE ggi_sdm;
 
 SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS Tugas_Tag;
+DROP TABLE IF EXISTS Tugas;
+DROP TABLE IF EXISTS Jobdesk_KPI;
+DROP TABLE IF EXISTS Akun_Pengguna;
 DROP TABLE IF EXISTS Evaluasi_Kinerja;
 DROP TABLE IF EXISTS Pengurus_Daerah;
 DROP TABLE IF EXISTS GG_Daerah;
@@ -94,6 +98,59 @@ CREATE TABLE Evaluasi_Kinerja (
   nilai_akhir DECIMAL(5,2) NOT NULL DEFAULT 0 CHECK (nilai_akhir >= 0),
   PRIMARY KEY (id_pengurus, bulan, periode),
   CONSTRAINT fk_evaluasi_pengurus FOREIGN KEY (id_pengurus) REFERENCES Pengurus(id_pengurus)
+    ON UPDATE CASCADE ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+CREATE TABLE Akun_Pengguna (
+  id_user INT AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(100) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  role ENUM('admin','user') NOT NULL DEFAULT 'user',
+  id_pengurus VARCHAR(12) NULL UNIQUE,
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_akun_pengurus FOREIGN KEY (id_pengurus) REFERENCES Pengurus(id_pengurus)
+    ON UPDATE CASCADE ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+CREATE TABLE Jobdesk_KPI (
+  id_divisi VARCHAR(20) NOT NULL,
+  no_kpi VARCHAR(10) NOT NULL,
+  periode VARCHAR(20) NOT NULL,
+  deskripsi_target TEXT NOT NULL,
+  persentase_tercapai DECIMAL(5,2) NOT NULL DEFAULT 0 CHECK (persentase_tercapai >= 0 AND persentase_tercapai <= 100),
+  PRIMARY KEY (id_divisi, no_kpi),
+  CONSTRAINT fk_kpi_divisi FOREIGN KEY (id_divisi) REFERENCES Divisi(id_divisi)
+    ON UPDATE CASCADE ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+CREATE TABLE Tugas (
+  id_tugas VARCHAR(12) PRIMARY KEY,
+  id_divisi VARCHAR(20) NOT NULL,
+  no_kpi VARCHAR(10) NOT NULL,
+  id_pengurus VARCHAR(12) NOT NULL,
+  id_pemberi VARCHAR(12) NULL,
+  nama_tugas VARCHAR(100) NOT NULL,
+  deskripsi TEXT NULL,
+  start_date DATE NULL,
+  end_date DATE NULL,
+  status_penyelesaian ENUM('Belum Dikerjakan','Sedang Dikerjakan','Selesai') NOT NULL DEFAULT 'Belum Dikerjakan',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_tugas_kpi FOREIGN KEY (id_divisi, no_kpi) REFERENCES Jobdesk_KPI(id_divisi, no_kpi)
+    ON UPDATE CASCADE ON DELETE RESTRICT,
+  CONSTRAINT fk_tugas_pengurus FOREIGN KEY (id_pengurus) REFERENCES Pengurus(id_pengurus)
+    ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT fk_tugas_pemberi FOREIGN KEY (id_pemberi) REFERENCES Pengurus(id_pengurus)
+    ON UPDATE CASCADE ON DELETE SET NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE Tugas_Tag (
+  id_tugas VARCHAR(12) NOT NULL,
+  id_pengurus VARCHAR(12) NOT NULL,
+  PRIMARY KEY (id_tugas, id_pengurus),
+  CONSTRAINT fk_tag_tugas FOREIGN KEY (id_tugas) REFERENCES Tugas(id_tugas)
+    ON UPDATE CASCADE ON DELETE CASCADE,
+  CONSTRAINT fk_tag_pengurus FOREIGN KEY (id_pengurus) REFERENCES Pengurus(id_pengurus)
     ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
