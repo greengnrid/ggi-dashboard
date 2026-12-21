@@ -8,7 +8,6 @@ DROP TABLE IF EXISTS Tugas_Tag;
 DROP TABLE IF EXISTS Tugas;
 DROP TABLE IF EXISTS Jobdesk_KPI;
 DROP TABLE IF EXISTS Akun_Pengguna;
-DROP TABLE IF EXISTS Evaluasi_Kinerja;
 DROP TABLE IF EXISTS Pengurus_Daerah;
 DROP TABLE IF EXISTS GG_Daerah;
 DROP TABLE IF EXISTS Pengurus_Pusat_Jabatan;
@@ -87,18 +86,6 @@ CREATE TABLE Pengurus_Daerah (
     ON UPDATE CASCADE ON DELETE CASCADE,
   CONSTRAINT fk_daerah_ggdaerah FOREIGN KEY (id_ggdaerah) REFERENCES GG_Daerah(id_ggdaerah)
     ON UPDATE CASCADE ON DELETE RESTRICT
-) ENGINE=InnoDB;
-
-CREATE TABLE Evaluasi_Kinerja (
-  id_pengurus VARCHAR(12) NOT NULL,
-  bulan TINYINT NOT NULL,
-  periode VARCHAR(20) NOT NULL,
-  skor_kehadiran_rapat DECIMAL(5,2) NOT NULL DEFAULT 0 CHECK (skor_kehadiran_rapat >= 0),
-  skor_penyelesaian_tugas DECIMAL(5,2) NOT NULL DEFAULT 0 CHECK (skor_penyelesaian_tugas >= 0),
-  nilai_akhir DECIMAL(5,2) NOT NULL DEFAULT 0 CHECK (nilai_akhir >= 0),
-  PRIMARY KEY (id_pengurus, bulan, periode),
-  CONSTRAINT fk_evaluasi_pengurus FOREIGN KEY (id_pengurus) REFERENCES Pengurus(id_pengurus)
-    ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
 CREATE TABLE Akun_Pengguna (
@@ -214,8 +201,3 @@ INSERT INTO Pengurus_Daerah (id_pengurus,id_ggdaerah,divisi,jabatan) VALUES
 ('D-2026-003','GGD-KAB-003','Hubungan Masyarakat & Media','Kepala Divisi'),
 ('D-2026-004','GGD-KAB-004','Kaderisasi & PSDM','Staf Divisi'),
 ('D-2026-005','GGD-SEK-001','Program & Aksi Lingkungan','Kepala Divisi');
-
-INSERT INTO Evaluasi_Kinerja VALUES
-('P-2026-001',1,'2025/2026',95,90,92.5),('P-2026-002',1,'2025/2026',90,88,89),
-('P-2026-003',1,'2025/2026',85,92,88.5),('D-2026-001',1,'2025/2026',88,90,89),
-('D-2026-002',1,'2025/2026',92,86,89);
